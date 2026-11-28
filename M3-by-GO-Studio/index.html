@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17131f">
+  <meta name="description" content="M3 by GO Studio — an open-source Java Android UI library with adaptive theming, Android widget styling, interactive component previews and developer documentation.">
+  <meta name="keywords" content="M3 by GO Studio, Android, Java, UI library, adaptive theming, Android theming, open source">
+  <meta property="og:title" content="M3 by GO Studio — Build with harmony">
+  <meta property="og:description" content="A Java-powered Android UI library. Explore the engine, interactive component previews, developer guidance and source code.">
+  <meta property="og:type" content="website">
+  <title>M3 by GO Studio — Build with harmony</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="M3 by GO Studio home">
+        <span class="brand-mark">M<span>3</span></span>
+        <span class="brand-copy"><strong>M3 by GO Studio</strong><small>HARMONY · STABILITY · COMFORT</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#features">Overview</a>
+        <a href="#components">Components</a>
+        <a href="#developers">Developers</a>
+        <a href="#quickstart">Quick start</a>
+        <a href="#colors">Color principles</a>
+        <a href="#compatibility">Compatibility</a>
+        <a href="#community">Community</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Switch color theme" title="Switch theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <a class="button button-small button-primary github-link" href="https://github.com/" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#features">Overview</a><a href="#components">Components</a><a href="#developers">Developers</a><a href="#quickstart">Quick start</a><a href="#colors">Color principles</a>
+      <a href="#compatibility">Compatibility</a><a href="#community">Community</a>
+    </div>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> OPEN SOURCE · VERSION 1.0.0-ALPHA</div>
+          <h1>Build Android experiences<br><span class="gradient-text">with harmony.</span></h1>
+          <p class="hero-lead">Meet M3: a Java-powered Android UI library from GO Studio, designed to support adaptive themes, consistent interface roles and a smoother Android development workflow.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#quickstart">Explore the engine <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary github-link" href="https://github.com/" target="_blank" rel="noopener">Explore on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="mini-check">✓</i> 100% Java</span>
+            <span><i class="mini-check">✓</i> Source-first release</span>
+            <span><i class="mini-check">✓</i> Android 10–14 tested</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract M3 color system illustration">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="art-grid"></div>
+          <div class="art-card art-card-main">
+            <div class="art-card-head"><span class="tiny-mark">M3</span><span class="art-dots">•••</span></div>
+            <div class="art-title">A more harmonious<br>Android interface.</div>
+            <div class="art-swatches"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="art-lines"><i></i><i></i><i></i></div>
+            <div class="art-chip">Color system · Java</div>
+          </div>
+          <div class="floating-tag tag-top"><span class="tag-dot pink"></span> Adaptive themes</div>
+          <div class="floating-tag tag-bottom"><span class="tag-dot orange"></span> Color harmony</div>
+          <div class="art-caption">DESIGNED BY GO STUDIO</div>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="section-wrap trust-inner">
+          <span>BUILT WITH</span><strong>JAVA</strong><b>·</b><strong>ANDROIDX</strong><b>·</b><strong>MATERIAL COMPONENTS</strong><b>·</b><span>AN OPEN SOURCE PROJECT</span>
+        </div>
+      </section>
+
+      <section class="section-wrap section-block" id="features">
+        <div class="section-heading">
+          <div><div class="eyebrow">WHY M3</div><h2>Tools for a more <span class="gradient-text">consistent UI.</span></h2></div>
+          <p>M3 brings related interface concerns into one engine, so developers can focus more on building their applications.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-large">
+            <div class="feature-icon icon-gradient">◈</div><span class="feature-kicker">01 / COLOR FOUNDATIONS</span>
+            <h3>Color that works together.</h3><p>Explore the color architecture and semantic roles that help keep interface themes visually consistent.</p>
+            <div class="mini-palette"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-pink">◐</div><span class="feature-kicker">02 / ADAPTIVE THEMING</span>
+            <h3>Light and dark, considered.</h3><p>Keep visual roles aligned across light and dark appearances.</p>
+            <div class="theme-preview"><div class="theme-preview-light"><i></i><i></i><i></i></div><div class="theme-preview-dark"><i></i><i></i><i></i></div></div>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-orange">⌘</div><span class="feature-kicker">03 / SIMPLE INTEGRATION</span>
+            <h3>One setup. Clear intent.</h3><p>Apply the engine across activities through a single application-level setup call.</p>
+            <code class="inline-code">M3Engine.applyToActivitiesIfAvailable(...)</code>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon icon-teal">▤</div><span class="feature-kicker">04 / JAVA NATIVE</span>
+            <h3>Made with Java.</h3><p>The M3 engine source is written in Java, with AndroidX and Material dependencies.</p>
+            <div class="java-stamp">JAVA <span>100%</span></div>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="section-wrap section-block showcase-section" id="components">
+        <div class="section-heading">
+          <div><div class="eyebrow">COMPONENT SHOWCASE</div><h2>Explore the <span class="gradient-text">components.</span></h2></div>
+          <p>Discover the Android widgets that M3 can style. These browser previews illustrate the intended appearance and interactions; they are not running Android views.</p>
+        </div>
+
+
+        <div class="real-showcase-intro">
+          <div class="real-showcase-copy">
+            <span class="component-type">CAPTURES DE L'APPLICATION ANDROID</span>
+            <h3>La vraie expérience M3, sur appareil.</h3>
+            <p>Ces captures proviennent de l'application de démonstration M3 by GO Studio. Elles montrent le rendu réel du moteur sur Android : palettes, modes d'affichage et composants natifs.</p>
+          </div>
+          <span class="real-showcase-tag">Captures fournies par le projet</span>
+        </div>
+
+        <div class="real-showcase-grid">
+          <figure class="real-showcase-card real-showcase-wide">
+            <img src="assets/showcase-dark-palettes.png" alt="Application M3 affichée sur trois téléphones Android en mode sombre avec différentes palettes de couleurs" loading="lazy">
+            <figcaption>
+              <div><span class="component-type">01 · MODE SOMBRE</span><h3>Couleurs personnalisées</h3></div>
+              <p>Plusieurs palettes et couleurs de départ affichées simultanément, avec les boutons et champs stylisés par M3.</p>
+            </figcaption>
+          </figure>
+          <figure class="real-showcase-card">
+            <img src="assets/showcase-light-palettes.png" alt="Application M3 sur trois téléphones Android en mode clair, avec une palette issue du fond d'écran et une palette bleue" loading="lazy">
+            <figcaption>
+              <div><span class="component-type">02 · MODE CLAIR</span><h3>Thèmes et couleurs du fond d'écran</h3></div>
+              <p>Comparaison de palettes claires, dont une source indiquée comme couleurs du fond d'écran.</p>
+            </figcaption>
+          </figure>
+          <figure class="real-showcase-card">
+            <img src="assets/showcase-overlays.png" alt="Application M3 avec une boîte de dialogue et une feuille du bas affichées sur plusieurs téléphones Android" loading="lazy">
+            <figcaption>
+              <div><span class="component-type">03 · COMPOSANTS</span><h3>Dialogues et bottom sheets</h3></div>
+              <p>Exemples des surfaces superposées et de leur apparence dans les thèmes présentés.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="showcase-footnote"><strong>Authenticité des aperçus</strong><span>Les visuels ci-dessus sont des captures réelles de l'application Android fournies pour le site. Les pages de documentation détailleront ensuite chaque composant à partir de son implémentation Java.</span></div>
+      </section>
+
+      <section class="developers-section" id="developers">
+        <div class="section-wrap section-block">
+          <div class="section-heading">
+            <div><div class="eyebrow">DEVELOPERS</div><h2>Build with <span class="gradient-text">M3.</span></h2></div>
+            <p>Start from the source code, understand how components are registered and use the engine APIs documented in the current project guide.</p>
+          </div>
+          <div class="developer-grid">
+            <article class="developer-card"><span class="developer-number">01</span><h3>Install from source</h3><p>Copy <code>src/com/gostudio/m3</code> into your Android or Sketchware Pro project, then add the documented dependencies.</p><span class="developer-meta">SOURCE-FIRST · NO AAR / MAVEN YET</span></article>
+            <article class="developer-card"><span class="developer-number">02</span><h3>Initialize the engine</h3><p>Register application-level activity handling once, then apply M3 to an individual Activity when needed.</p><pre><code>M3Engine.applyToActivitiesIfAvailable(
+    getApplication()
+);
+M3Engine.apply(this);</code></pre></article>
+            <article class="developer-card"><span class="developer-number">03</span><h3>Use semantic tags</h3><p>Style supported views through tags instead of manually assigning every color.</p><pre><code>android:tag="m3:outlined"
+android:tag="m3:bg=primaryContainer;text=onPrimaryContainer"</code></pre></article>
+            <article class="developer-card"><span class="developer-number">04</span><h3>Listen for theme changes</h3><p>Register a listener when a screen needs to react to a palette update, and remove it when no longer needed.</p><pre><code>M3Engine.addThemeListener(listener);
+M3Engine.removeThemeListener(listener);</code></pre></article>
+          </div>
+          <div class="developer-api">
+            <div><span class="component-type">ENGINE API</span><h3>Theme sources and modes</h3><p>The current source documents wallpaper colors, custom seed colors, image-derived palettes and system/light/dark modes.</p></div>
+            <div class="api-pills"><code>setCustomColor(...)</code><code>useWallpaperColors(...)</code><code>applyImage(...)</code><code>setThemeMode(...)</code><code>getColors()</code><code>getSeedSource()</code></div>
+          </div>
+          <p class="docs-source-note">The full technical guide and the complete example Activity are available in the repository under <code>docs/GUIDE.md</code> and <code>examples/M3DemoActivity.java</code>.</p>
+        </div>
+      </section>
+
+      <section class="quickstart-section" id="quickstart">
+        <div class="section-wrap quickstart-layout">
+          <div class="quickstart-copy">
+            <div class="eyebrow">GET STARTED</div>
+            <h2>Simple to start.<br><span class="gradient-text">Ready to explore.</span></h2>
+            <p>M3 is currently distributed as open source code. Clone the repository, inspect the implementation and follow the project documentation to integrate it into your Android project.</p>
+            <a class="text-link github-link" href="https://github.com/" target="_blank" rel="noopener">Open the source repository <span>↗</span></a>
+            <p class="small-note">A compiled AAR or Maven distribution is not available in this initial release.</p>
+          </div>
+          <div class="code-window">
+            <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>Application.java</span><span class="code-language">JAVA</span></div>
+            <div class="code-content">
+              <div class="code-label">01 · APPLICATION-LEVEL SETUP</div>
+              <pre><code><span class="cm">// Call once during application startup</span>
+<span class="accent-code">M3Engine</span>.<span class="fn">applyToActivitiesIfAvailable</span>(
+    <span class="kw">getApplication</span>()
+);</code></pre>
+              <button class="copy-button" data-copy="M3Engine.applyToActivitiesIfAvailable(getApplication());" type="button" aria-label="Copy application setup code">Copy code <span>▣</span></button>
+            </div>
+            <div class="code-divider"></div>
+            <div class="code-content code-content-second">
+              <div class="code-label">02 · ACTIVITY-LEVEL APPLICATION</div>
+              <pre><code><span class="ann">@Override</span>
+<span class="kw">protected void</span> <span class="fn">onCreate</span>(<span class="type">Bundle</span> state) {
+  <span class="kw">super</span>.onCreate(state);
+  <span class="accent-code">M3Engine</span>.<span class="fn">apply</span>(<span class="kw">this</span>);
+}</code></pre>
+              <button class="copy-button" data-copy="M3Engine.apply(this);" type="button" aria-label="Copy activity setup code">Copy code <span>▣</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap section-block" id="colors">
+        <div class="section-heading">
+          <div><div class="eyebrow">COLOR PRINCIPLES</div><h2>Consistency before <span class="gradient-text">automation.</span></h2></div>
+          <p>M3's color generation and harmonization behavior is still being refined. We prefer to document verified behavior rather than publish a preview that could suggest inaccurate or inconsistent results.</p>
+        </div>
+        <div class="color-policy">
+          <div class="color-policy-main">
+            <span class="policy-icon" aria-hidden="true">◈</span>
+            <div class="lab-label">CURRENT APPROACH</div>
+            <h3>Color generation is being evaluated.</h3>
+            <p>The automatic color-generation showcase is intentionally reserved for a later release. Until the results are sufficiently validated across different inputs and interface contexts, this website will not present an illustrative palette as if it were produced by the M3 engine.</p>
+            <span class="policy-status"><i></i> Under evaluation</span>
+          </div>
+          <div class="color-policy-details">
+            <article>
+              <span class="policy-number">01</span>
+              <div><h4>Semantic color roles</h4><p>Document the purpose of each role and how it is used by interface components.</p></div>
+            </article>
+            <article>
+              <span class="policy-number">02</span>
+              <div><h4>Light and dark themes</h4><p>Prioritize readable foregrounds, appropriate surfaces and consistent theme behavior.</p></div>
+            </article>
+            <article>
+              <span class="policy-number">03</span>
+              <div><h4>Validated harmonization</h4><p>Publish generation details and demonstrations only when their behavior has been checked against the actual Java implementation.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="compat-section" id="compatibility">
+        <div class="section-wrap compat-layout">
+          <div><div class="eyebrow">TESTED ENVIRONMENTS</div><h2>Built for Android.<br><span class="gradient-text">Tested across versions.</span></h2><p>The project has been tested by its maintainer on the Android versions listed here. These results describe the current test coverage, not a guarantee for every device or configuration.</p></div>
+          <div class="version-grid">
+            <div class="version-card"><strong>10</strong><span>Android</span><i>Tested</i></div>
+            <div class="version-card"><strong>11</strong><span>Android</span><i>Tested</i></div>
+            <div class="version-card"><strong>12</strong><span>Android</span><i>Tested</i></div>
+            <div class="version-card"><strong>14</strong><span>Android</span><i>Tested</i></div>
+          </div>
+        </div>
+        <div class="section-wrap dependency-note">
+          <span class="dependency-symbol">⌁</span><div><strong>Project dependencies</strong><p>AndroidX AppCompat · AndroidX Palette · Google Material Components (including LoadingIndicator where supported by the selected dependency version).</p></div>
+        </div>
+      </section>
+
+      <section class="section-wrap section-block" id="community">
+        <div class="community-card">
+          <div class="community-glow"></div>
+          <div class="community-content"><div class="eyebrow">BUILT IN THE OPEN</div><h2>Good ideas grow<br><span class="gradient-text">with a community.</span></h2><p>Explore the source, report issues, suggest improvements and help shape the next steps of M3 by GO Studio.</p>
+            <div class="hero-actions"><a class="button button-primary github-link" href="https://github.com/" target="_blank" rel="noopener">Visit GitHub <span>↗</span></a><a class="button button-secondary" href="mailto:gollcofficiel@gmail.com?subject=M3%20by%20GO%20Studio">Contact the team</a></div>
+          </div>
+          <div class="community-orbit" aria-hidden="true"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-core">M<span>3</span></div><i class="orbit-dot dot-a"></i><i class="orbit-dot dot-b"></i><i class="orbit-dot dot-c"></i></div>
+        </div>
+      </section>
+
+      <section class="section-wrap about-strip">
+        <div class="about-mark">GO</div><div><div class="eyebrow">A PROJECT BY GO STUDIO</div><h2>Creating tools with purpose.</h2><p>GO Studio — Créer, Innover, Inspirer.</p></div>
+        <a class="text-link" href="https://alainsmubbanji.github.io/GO-Studio/" target="_blank" rel="noopener">Discover GO Studio ↗</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="section-wrap footer-main">
+        <a class="brand" href="#home"><span class="brand-mark">M<span>3</span></span><span class="brand-copy"><strong>M3 by GO Studio</strong><small>HARMONY · STABILITY · COMFORT</small></span></a>
+        <div class="footer-links"><a href="#features">Overview</a><a href="#components">Components</a><a href="#developers">Developers</a><a href="#quickstart">Quick start</a><a href="#colors">Color principles</a><a href="#community">Community</a></div>
+        <div class="footer-social"><a class="github-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a><a href="mailto:gollcofficiel@gmail.com">Email ↗</a></div>
+      </div>
+      <div class="section-wrap footer-bottom"><span>© <span id="year"></span> GO Studio. M3 by GO Studio.</span><span>Independent open source project. Not affiliated with Google.</span><a href="#home">Back to top ↑</a></div>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
