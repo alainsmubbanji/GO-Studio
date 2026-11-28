@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6750A4">
+  <meta name="description" content="Découvrez BizPlus, un projet de GO Studio LLC en développement : une vision numérique pour valoriser les entreprises, leurs produits et leurs services, avec Lunaris AI. Présentation prévue en janvier 2027.">
+  <meta name="keywords" content="BizPlus, GO Studio LLC, projet BizPlus, Lunaris AI, plateforme commerciale, entreprises, catalogue numérique, commerce numérique, RDC">
+  <meta name="author" content="GO Studio LLC">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BizPlus — Un projet de GO Studio LLC">
+  <meta property="og:description" content="Découvrez la vision de BizPlus et ses fonctionnalités envisagées. Présentation prévue en janvier 2027.">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary">
+  <title>BizPlus — Projet en développement | GO Studio LLC</title>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --primary:#6750A4; --on-primary:#fff; --primary-container:#EADDFF;
+      --on-primary-container:#21005D; --secondary:#625B71;
+      --surface:#FFFBFE; --surface-container:#F3EDF7;
+      --surface-high:#ECE6F0; --text:#1D1B20; --muted:#625B71;
+      --outline:#79747E; --hero-glow:#EADDFF;
+      --shadow:0 8px 28px rgba(35,24,55,.08);
+      --radius:28px;
+    }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --primary:#D0BCFF; --on-primary:#381E72; --primary-container:#4F378B;
+      --on-primary-container:#EADDFF; --secondary:#CCC2DC;
+      --surface:#141218; --surface-container:#211F26;
+      --surface-high:#2B2930; --text:#E6E1E9; --muted:#CAC4D0;
+      --outline:#938F99; --hero-glow:#30264B;
+      --shadow:0 8px 28px rgba(0,0,0,.22);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--surface);color:var(--text);font-family:Roboto,"Segoe UI",Arial,sans-serif;line-height:1.65;transition:background .2s,color .2s}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--surface-high)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px}
+    .brand-mark{width:42px;height:42px;border-radius:15px;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font-weight:900}
+    .navlinks{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--muted)}
+    .navlinks a:hover{color:var(--primary)}
+    .nav-actions{display:flex;gap:9px;align-items:center}
+    .icon-btn{width:44px;height:44px;border:1px solid var(--outline);border-radius:50%;background:transparent;color:var(--text);display:grid;place-items:center;cursor:pointer}
+    .icon-btn:hover{background:var(--surface-container)}
+    .icon{width:21px;height:21px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .menu-btn{display:none}
+    .hero{padding:100px 0 86px;background:radial-gradient(ellipse at 85% 15%,var(--hero-glow),transparent 42%),radial-gradient(ellipse at 5% 95%,var(--surface-container),transparent 40%)}
+    .hero-inner{max-width:850px}
+    .status{display:inline-flex;align-items:center;gap:9px;border-radius:100px;padding:9px 15px;background:#F9E8C7;color:#704600;font-size:13px;font-weight:800}
+    [data-theme="dark"] .status{background:#59431F;color:#FFE0A3}
+    .status-dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+    h1{font-size:clamp(46px,8vw,78px);line-height:1.04;letter-spacing:-2.8px;margin:25px 0 20px}
+    h1 span{color:var(--primary)}
+    .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:720px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:100px;font-weight:750;border:1px solid transparent;transition:transform .18s,opacity .18s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--primary);color:var(--on-primary)}
+    .btn-tonal{background:var(--primary-container);color:var(--on-primary-container)}
+    .btn-outline{border-color:var(--outline);color:var(--text)}
+    section{padding:76px 0}
+    .eyebrow{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;font-weight:850;color:var(--primary)}
+    h2{font-size:clamp(30px,5vw,43px);line-height:1.18;letter-spacing:-1px;margin:12px 0}
+    .intro{max-width:730px;color:var(--muted);font-size:17px}
+    .soft{background:var(--surface-container)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+    .card{background:var(--surface-container);padding:25px;border-radius:var(--radius);border:1px solid transparent;transition:transform .2s,background .2s;min-height:190px}
+    .soft .card{background:var(--surface)}
+    .card:hover{transform:translateY(-4px);border-color:var(--outline)}
+    .card-icon{width:49px;height:49px;border-radius:16px;background:var(--primary-container);color:var(--on-primary-container);display:grid;place-items:center;margin-bottom:17px}
+    .card h3{font-size:18px;margin:0 0 8px}
+    .card p{font-size:14px;color:var(--muted);margin:0}
+    .lunaris{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:30px;padding:clamp(28px,6vw,62px);border-radius:36px;background:linear-gradient(135deg,#30205C,#6750A4 65%,#8273CA);color:white}
+    .lunaris .eyebrow{color:#EADDFF}
+    .lunaris p{color:#E8DEF8}
+    .lunaris ul{padding-left:20px;color:#F3EDFF}
+    .lunaris li{margin:9px 0}
+    .moon{width:150px;height:150px;border-radius:50%;border:1px solid #D0BCFF;display:grid;place-items:center;margin:auto;background:#FFFFFF12;font-size:65px}
+    .callout{margin-top:18px;font-size:12px!important;opacity:.85}
+    .steps{border-left:3px solid var(--primary-container);padding-left:25px;margin:34px 0 0 8px}
+    .step{position:relative;margin:0 0 28px}
+    .step:before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--primary)}
+    .step p{color:var(--muted);margin:5px 0}
+    .contact-box{background:var(--primary-container);color:var(--on-primary-container);border-radius:34px;padding:clamp(28px,6vw,58px);text-align:center}
+    .contact-box .eyebrow{color:var(--on-primary-container)}
+    .contact-box p{max-width:650px;margin:12px auto 24px}
+    .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+    .contact-actions .btn-primary{background:var(--on-primary-container);color:var(--primary-container)}
+    footer{padding:35px 0;background:var(--surface-container);color:var(--muted);font-size:13px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .footer-inner strong{color:var(--text)}
+    .small{font-size:12px;color:var(--muted)}
+    @media(max-width:800px){.navlinks{display:none}.menu-btn{display:grid}.grid{grid-template-columns:repeat(2,1fr)}.lunaris{grid-template-columns:1fr}.moon{width:110px;height:110px;font-size:48px}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding:72px 0}.nav{min-height:64px}section{padding:58px 0}h1{letter-spacing:-1.5px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"GO Studio LLC",
+    "email":"gollcofficiel@gmail.com",
+    "telephone":"+243994855560",
+    "description":"Organisation à l'origine du projet BizPlus."
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#accueil" aria-label="BizPlus, accueil">
+      <span class="brand-mark">B</span><span>BizPlus</span>
+    </a>
+    <nav class="navlinks" aria-label="Navigation principale">
+      <a href="#projet">Le projet</a>
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#lunaris">Lunaris AI</a>
+      <a href="#avenir">Perspectives</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Activer le thème sombre" title="Changer de thème">
+        <svg class="icon" id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Afficher la navigation" aria-expanded="false">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="wrap hero-inner">
+      <span class="status"><span class="status-dot"></span> À venir — Janvier 2027</span>
+      <h1>Découvrez une nouvelle vision du <span>commerce numérique.</span></h1>
+      <p class="lead">BizPlus est un projet de GO Studio LLC qui ambitionne de rapprocher les entreprises, leurs produits et leurs clients dans un environnement numérique moderne, accessible et évolutif.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projet">Découvrir BizPlus <span aria-hidden="true">→</span></a>
+        <a class="btn btn-tonal" href="#contact">Partager une suggestion</a>
+      </div>
+      <p class="small">Projet en développement · Présentation publique envisagée en janvier 2027</p>
+    </div>
+  </section>
+
+  <section id="projet">
+    <div class="wrap">
+      <span class="eyebrow">À propos du projet</span>
+      <h2>Qu'est-ce que BizPlus ?</h2>
+      <p class="intro">BizPlus est une initiative technologique en cours de conception et de développement. Sa vision est de proposer un espace numérique où les entreprises pourront présenter leurs activités, mettre en valeur leurs produits et services et faciliter les échanges avec leur public.</p>
+      <p class="intro">Le projet est porté par GO Studio LLC. Cette page a pour objectif de faire connaître son orientation, ses ambitions et les fonctionnalités envisagées, tout en recueillant les idées des personnes intéressées.</p>
+    </div>
+  </section>
+
+  <section class="soft" id="fonctionnalites">
+    <div class="wrap">
+      <span class="eyebrow">Vision fonctionnelle</span>
+      <h2>Ce que BizPlus envisage.</h2>
+      <p class="intro">Les éléments ci-dessous représentent des pistes de développement. Ils ne constituent pas des services actuellement disponibles.</p>
+      <div class="grid">
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01"/></svg></div><h3>Profils d'entreprise</h3><p>Des espaces dédiés à la présentation des entreprises, de leurs activités et de leurs informations.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.8h8.6a2 2 0 0 0 2-1.6L21 8H6M10 21h.01M18 21h.01"/></svg></div><h3>Catalogue numérique</h3><p>Une vitrine pour organiser et présenter les produits et les services.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M20 12V7l-8-4-8 4v5c0 5 3.4 8 8 10 4.6-2 8-5 8-10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Promotions</h3><p>Des espaces pour mettre en avant des offres et actualités commerciales.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>Explorer</h3><p>Un environnement de découverte des entreprises, produits et services.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-9 8.5 9 9 0 0 1-4-.9L3 21l1.9-4.5A8 8 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/></svg></div><h3>Messagerie</h3><p>Des possibilités de communication entre les utilisateurs de la plateforme.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19V5m0 14h17M8 15l3-4 3 2 5-7"/></svg></div><h3>Outils de gestion</h3><p>Des outils numériques envisagés pour accompagner les activités professionnelles.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20m-15 5h4"/></svg></div><h3>Moyens de paiement</h3><p>Une réflexion autour de l'intégration de solutions de paiement adaptées aux utilisateurs.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2 15 8l7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"/></svg></div><h3>Écosystème évolutif</h3><p>Une base appelée à évoluer selon les besoins et les retours des utilisateurs.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Intelligence artificielle</h3><p>L'intégration envisagée de Lunaris AI pour enrichir l'expérience BizPlus.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lunaris">
+    <div class="wrap">
+      <div class="lunaris">
+        <div>
+          <span class="eyebrow">Intelligence artificielle · GO Studio</span>
+          <h2>BizPlus avec Lunaris AI.</h2>
+          <p>Lunaris AI est envisagé comme une composante intelligente de l'écosystème BizPlus. Son intégration pourrait apporter une assistance contextuelle et faciliter certaines interactions au sein de la plateforme.</p>
+          <ul>
+            <li>Assistance et orientation des utilisateurs.</li>
+            <li>Aide à la découverte des fonctionnalités de BizPlus.</li>
+            <li>Accompagnement autour de certaines activités commerciales.</li>
+            <li>Une expérience intelligente intégrée à l'écosystème.</li>
+          </ul>
+          <p class="callout">Intégration et capacités à confirmer au cours du développement.</p>
+        </div>
+        <div class="moon" aria-hidden="true">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="avenir">
+    <div class="wrap">
+      <span class="eyebrow">État du projet</span>
+      <h2>Une vision qui se construit progressivement.</h2>
+      <p class="intro">BizPlus est actuellement en développement. La présentation publique du projet est envisagée pour janvier 2027. Les étapes suivantes dépendront de l'avancement et des priorités de développement.</p>
+      <div class="steps">
+        <div class="step"><h3>Conception et développement</h3><p>Construction progressive de l'application, de son interface et de ses composantes.</p><span class="status">En cours</span></div>
+        <div class="step"><h3>Présentation du projet</h3><p>Faire découvrir la vision, les objectifs et les fonctionnalités envisagées de BizPlus.</p><span class="status">À venir — Janvier 2027</span></div>
+        <div class="step"><h3>Évolutions futures</h3><p>Continuer le développement et étudier les retours et suggestions reçus.</p><span class="status">À définir</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <span class="eyebrow">Votre avis compte</span>
+        <h2>Une idée ou une suggestion pour BizPlus ?</h2>
+        <p>Les personnes intéressées peuvent partager leurs propositions, remarques ou idées pour contribuer à la réflexion autour du projet. Les suggestions seront examinées par l'équipe porteuse du projet.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:gollcofficiel@gmail.com?subject=Suggestion%20pour%20BizPlus">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            Envoyer un e-mail
+          </a>
+          <a class="btn btn-outline" href="https://wa.me/243994855560?text=Bonjour%2C%20je%20souhaite%20partager%20une%20suggestion%20pour%20BizPlus." target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/><path d="M8.5 8.5c.5 2.5 2.5 4.5 5 5l1-1 2 1c-.2 1.2-1 2-2.2 2-3.5-.4-6.4-3.3-6.8-6.8 0-1.2.8-2 2-2.2l1 2-1 1Z"/></svg>
+            Contacter sur WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div><strong>BizPlus</strong><br>Un projet de GO Studio LLC.<br><span class="small">Créer, Innover, Inspirer.</span></div>
+    <div>Projet en développement · Présentation prévue en janvier 2027<br>© 2026 GO Studio LLC. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeButton = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+
+  function setTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    const dark = theme === 'dark';
+    themeButton.setAttribute('aria-label', dark ? 'Activer le thème clair' : 'Activer le thème sombre');
+    themeIcon.innerHTML = dark
+      ? '<path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/>'
+      : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>';
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#141218' : '#6750A4');
+  }
+
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  setTheme(prefersDark ? 'dark' : 'light');
+  themeButton.addEventListener('click', () => {
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  const menuButton = document.getElementById('menuToggle');
+  menuButton.addEventListener('click', () => {
+    const nav = document.querySelector('.navlinks');
+    const open = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!open));
+    nav.style.display = open ? 'none' : 'flex';
+    nav.style.position = 'absolute';
+    nav.style.top = '64px';
+    nav.style.left = '0';
+    nav.style.right = '0';
+    nav.style.padding = '20px 5%';
+    nav.style.background = 'var(--surface)';
+    nav.style.flexDirection = 'column';
+    nav.style.alignItems = 'flex-start';
+    nav.style.borderBottom = '1px solid var(--surface-high)';
+  });
+  document.querySelectorAll('.navlinks a').forEach(link => link.addEventListener('click', () => {
+    if (window.innerWidth <= 800) {
+      document.querySelector('.navlinks').style.display = 'none';
+      menuButton.setAttribute('aria-expanded', 'false');
+    }
+  }));
+</script>
+</body>
+</html>
